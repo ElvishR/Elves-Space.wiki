@@ -1,0 +1,1 @@
+BlindBox Privacy Policy
